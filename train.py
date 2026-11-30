@@ -59,7 +59,7 @@ param_grids = {
   "model__solver": ["liblinear"]
 },
 "KNN": {
- "model__n_neighbours": [3,5,7,9]
+ "model__n_neighbours": [3,5,7,9],
  "model__weights": ["uniform", "distance"]
 },
 "Decision Tree": {
