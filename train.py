@@ -59,6 +59,7 @@ param_grids = {
   "model__solver": ["liblinear"]
 },
 "KNN": {
+ "model__n_neighbours": [3,5,7,9]
  "model__weights": ["uniform", "distance"]
 },
 "Decision Tree": {
@@ -66,6 +67,7 @@ param_grids = {
  "model__min_samples_split": [2, 5, 10]
 },
 "Random Forest": {
+ "model__n_estimators":[100,200],
  "model__max_depth": [None, 5, 10],
  "model__min_samples_split": [2, 5]
 },
