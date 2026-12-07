@@ -59,7 +59,7 @@ param_grids = {
   "model__solver": ["liblinear"]
 },
 "KNN": {
- "model__n_neighbours": [3,5,7,9],
+ "model__n_neighbors": [3,5,7,9],
  "model__weights": ["uniform", "distance"]
 },
 "Decision Tree": {
@@ -141,7 +141,7 @@ print(
   y_test,
   y_pred,
   target_names=data.target_names
-)
+ )
 )
 print("\nConfusion Matrix:")
 print(confusion_matrix(y_test, y_pred))
