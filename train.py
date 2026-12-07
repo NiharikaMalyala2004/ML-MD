@@ -50,7 +50,7 @@ models = {
 "Random Forest": RandomForestClassifier(
 random_state=42
 ),
- "SVM": SVC()
+ "SVM": SVC(probability=True)
 }
 # STEP 5: Define hyperparameter grids
 param_grids = {
