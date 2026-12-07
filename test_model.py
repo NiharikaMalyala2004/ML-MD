@@ -40,7 +40,7 @@ def test_prediction_probabilities(model, sample_data):
     assert probabilities.shape == (5, 2)
     assert np.all(probabilities >= 0)
     assert np.all(probabilities <= 1)
-    assert np.allclose(probabilities.sum(axis=1), 1)
+    assert np.allclose(probabilities.sum(axis=1), 1.0)
 # TEST 6: Check pipeline structure
 def test_model_pipeline(model):
     assert hasattr(model, "named_steps")
