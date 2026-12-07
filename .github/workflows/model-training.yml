@@ -29,7 +29,7 @@ jobs:
        python -m pip install --upgrade pip
        
        python -m pip install pandas numpy scikit-learn joblib pytest
-    - name: Execute Model Test
+    - name: Execute Model Training
       run: python train.py
     - name: Execute Model Tests
       run: python -v test_model.py
